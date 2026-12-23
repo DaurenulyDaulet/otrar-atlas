@@ -1,3 +1,5 @@
+[Открыть в браузере](https://daurenulydaulet.github.io/otrar-atlas/) · [Весь курс](https://daurenulydaulet.github.io/dala-history/)
+
 # Дороги Отрара
 
 Выберите направление из Отрара. Изучите четыре ветви торговой сети и проверьте себя. Схема без масштаба.
